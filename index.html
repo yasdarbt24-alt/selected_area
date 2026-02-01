@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Society Members - Flat Area Information</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Society Members - Flat Information</h1>
+        </header>
+        
+        <div class="controls">
+            <div class="search-section">
+                <label for="memberSelect">Select Member:</label>
+                <div class="custom-dropdown" id="customDropdown">
+                    <div class="dropdown-header" id="dropdownHeader">
+                        <span class="dropdown-placeholder">-- Select a Member --</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </div>
+                    <div class="dropdown-content" id="dropdownContent">
+                        <div class="dropdown-search">
+                            <input type="text" id="searchInput" placeholder="Search members..." autocomplete="off">
+                        </div>
+                        <button class="reset-btn" id="resetBtn">Reset</button>
+                        <div class="dropdown-options" id="dropdownOptions"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="button-section">
+                <button id="jodiButton" class="jodi-btn">Members with Jodi/Split/Others</button>
+            </div>
+        </div>
+        
+        <div id="memberDetails" class="member-details hidden">
+            <h2>Member Details</h2>
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span class="label">Member Name:</span>
+                    <span id="memberName" class="value">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Wing / Flat No:</span>
+                    <span id="wingFlat" class="value">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Flat Selected:</span>
+                    <span id="flatSelected" class="value">-</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="members-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
